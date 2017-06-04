@@ -1,0 +1,1 @@
+http://techlife.cookpad.com/entry/timeseries-database-001
