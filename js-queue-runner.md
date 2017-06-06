@@ -1,3 +1,5 @@
+Sequential non-blocking queue processing design.
+
 # Library
 ```
 var Qu = function(){
