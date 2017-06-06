@@ -1,3 +1,4 @@
+# Library
 ```
 var Qu = function(){
     this.store = [];
